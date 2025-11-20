@@ -1,0 +1,3 @@
+module github.com/vbardakos/duolingua/tokenizer
+
+go 1.24.4
